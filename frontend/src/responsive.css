@@ -1,0 +1,236 @@
+
+@media (max-width: 650px) {
+  .navbar {
+    height: auto;
+    min-height: 72px;
+    padding: 15px 5%;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .brand {
+    font-size: 21px;
+  }
+
+  .nav-links {
+    width: 100%;
+    gap: 17px;
+    overflow-x: auto;
+    padding: 4px 0;
+  }
+
+  .nav-links button {
+    flex-shrink: 0;
+    font-size: 12px;
+  }
+
+  .main-container,
+  .admin-shell {
+    width: 90%;
+  }
+
+  .hero {
+    width: 94%;
+    min-height: 430px;
+    margin-top: 14px;
+    background-position: 58% center;
+  }
+
+  .hero-copy {
+    padding: 35px 25px;
+  }
+
+  .hero-copy h1 {
+    font-size: 39px;
+    letter-spacing: -1.4px;
+  }
+
+  .hero-copy p {
+    font-size: 14px;
+  }
+
+  .search-section {
+    width: 90%;
+    margin-top: -25px;
+    padding: 22px 18px;
+  }
+
+  .search-heading h2,
+  .section-title h2 {
+    font-size: 21px;
+  }
+
+  .search-form {
+    grid-template-columns: 1fr;
+  }
+
+  .search-form > button {
+    width: 100%;
+  }
+
+  .destinations-section {
+    padding-top: 52px;
+  }
+
+  .destination-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 11px;
+  }
+
+  .destination-card {
+    height: 185px;
+  }
+
+  .destination-overlay {
+    padding: 13px;
+  }
+
+  .destination-overlay strong {
+    font-size: 17px;
+  }
+
+  .benefits-section {
+    grid-template-columns: 1fr;
+    margin-bottom: 40px;
+  }
+
+  .content-section {
+    padding: 35px 0 55px;
+  }
+
+  .section-title {
+    align-items: flex-start;
+  }
+
+  .compact-search {
+    padding: 15px;
+  }
+
+  .flight-card {
+    padding: 18px;
+  }
+
+  .flight-route {
+    grid-template-columns: 1fr 55px 1fr;
+    gap: 8px;
+    padding: 22px 0;
+  }
+
+  .flight-route strong {
+    font-size: 23px;
+  }
+
+  .flight-route span,
+  .flight-route small {
+    font-size: 10px;
+  }
+
+  .flight-card-bottom {
+    align-items: flex-end;
+  }
+
+  .flight-card-bottom strong {
+    font-size: 19px;
+  }
+
+  .flight-card-bottom .primary-button {
+    padding: 11px 13px;
+    font-size: 12px;
+  }
+
+  .booking-card {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .booking-card > div:nth-child(2) {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .detail-card {
+    padding: 20px;
+  }
+
+  .detail-booking,
+  .booking-detail-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .detail-route {
+    padding: 20px 10px;
+  }
+
+  .auth-layout {
+    padding: 25px 5%;
+    gap: 20px;
+  }
+
+  .auth-side {
+    min-height: 260px;
+    padding: 30px 25px;
+  }
+
+  .auth-side h1 {
+    font-size: 35px;
+  }
+
+  .auth-card {
+    padding: 25px 20px;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .stat-card {
+    min-height: 105px;
+    padding: 15px;
+  }
+
+  .stat-card strong {
+    font-size: 23px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .flight-form {
+    padding: 19px;
+  }
+
+  .admin-shortcuts {
+    padding: 16px;
+  }
+
+  .footer {
+    padding: 25px 5%;
+    flex-wrap: wrap;
+  }
+
+  .message-bar {
+    width: 90%;
+  }
+}
+
+@media (max-width: 380px) {
+  .hero-copy h1 {
+    font-size: 33px;
+  }
+
+  .destination-card {
+    height: 160px;
+  }
+
+  .flight-route strong {
+    font-size: 20px;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+}
